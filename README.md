@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0836-rectangle-overlap) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0042-trapping-rain-water) |
+| [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1310-xor-queries-of-a-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1310-xor-queries-of-a-subarray) |
 | [1386-cinema-seat-allocation](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1386-cinema-seat-allocation) |
 | [1539-kth-missing-positive-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1539-kth-missing-positive-number) |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1386-cinema-seat-allocation](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1386-cinema-seat-allocation) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -55,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sliding Window
@@ -118,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1310-xor-queries-of-a-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1310-xor-queries-of-a-subarray) |
 | [1386-cinema-seat-allocation](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1386-cinema-seat-allocation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -150,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1539-kth-missing-positive-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1539-kth-missing-positive-number) |
 ## Backtracking
 |  |
