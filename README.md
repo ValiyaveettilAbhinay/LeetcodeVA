@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0836-rectangle-overlap) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0119-pascals-triangle-ii) |
+| [0189-rotate-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0283-move-zeroes) |
 | [1310-xor-queries-of-a-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1310-xor-queries-of-a-subarray) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0042-trapping-rain-water) |
+| [0189-rotate-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0283-move-zeroes) |
 ## Monotonic Stack
 |  |
