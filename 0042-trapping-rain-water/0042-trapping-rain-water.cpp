@@ -1,34 +1,30 @@
 class Solution {
 public:
-    int trap(vector<int>& height) {
+    int trap(vector<int>& nums) {
         
 
         stack<int>st;
 
-        int n = height.size();
-        int trap = 0;
+        int n = nums.size();
 
-        for(int i = 0;i<n;i++){
+        int ans = 0;
 
-            while(!st.empty() && height[st.top()] < height[i]){
-
-                int top = st.top();
+        for (int i = 0; i < n; i++) {
+            while (!st.empty() && nums[st.top()] < nums[i]) {
+                int mid = st.top();
                 st.pop();
 
-                if(st.empty()){
-                    break;
+                if (!st.empty()) {
+                    int left = st.top();
+                    int width = i - left - 1;
+                    int height = min(nums[i], nums[left]) - nums[mid];
+                    ans += width * height;
                 }
-
-                int h = min(height[st.top()],height[i]) - height[top];
-                int w = i - st.top() - 1;
-
-
-                trap += (h * w);
-            } 
+            }
 
             st.push(i);
         }
 
-        return trap;
+        return ans;
     }
 };
