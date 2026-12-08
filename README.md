@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0119-pascals-triangle-ii) |
+| [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0283-move-zeroes) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1386-cinema-seat-allocation](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1386-cinema-seat-allocation) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -178,4 +181,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
