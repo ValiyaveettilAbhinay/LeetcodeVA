@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0904-fruit-into-baskets) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0930-binary-subarrays-with-sum) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0032-longest-valid-parentheses) |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
 | [0394-decode-string](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0394-decode-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0678-valid-parenthesis-string) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1310-xor-queries-of-a-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1310-xor-queries-of-a-subarray) |
 | [1386-cinema-seat-allocation](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1386-cinema-seat-allocation) |
@@ -244,4 +248,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0005-longest-palindromic-substring) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
