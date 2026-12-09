@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0485-max-consecutive-ones) |
 | [0904-fruit-into-baskets](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0930-binary-subarrays-with-sum) |
 | [1310-xor-queries-of-a-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1310-xor-queries-of-a-subarray) |
