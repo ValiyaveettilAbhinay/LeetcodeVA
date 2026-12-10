@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0119-pascals-triangle-ii) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0119-pascals-triangle-ii) |
 | [0678-valid-parenthesis-string](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0678-valid-parenthesis-string) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
 ## Counting
 |  |
