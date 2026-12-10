@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0485-max-consecutive-ones) |
+| [0525-contiguous-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0525-contiguous-array) |
 | [0904-fruit-into-baskets](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1004-max-consecutive-ones-iii) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0187-repeated-dna-sequences) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0525-contiguous-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0525-contiguous-array) |
 | [0904-fruit-into-baskets](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1248-count-number-of-nice-subarrays) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0525-contiguous-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1248-count-number-of-nice-subarrays) |
