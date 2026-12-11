@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0523-continuous-subarray-sum) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1004-max-consecutive-ones-iii) |
@@ -293,4 +295,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0523-continuous-subarray-sum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
