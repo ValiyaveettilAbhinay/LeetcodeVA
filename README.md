@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0119-pascals-triangle-ii) |
+| [0162-find-peak-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0189-rotate-array) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0069-sqrtx) |
+| [0162-find-peak-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1004-max-consecutive-ones-iii) |
