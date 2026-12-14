@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0525-contiguous-array) |
+| [0875-koko-eating-bananas](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1004-max-consecutive-ones-iii) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0268-missing-number) |
+| [0875-koko-eating-bananas](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1004-max-consecutive-ones-iii) |
 | [1539-kth-missing-positive-number](https://github.com/ValiyaveettilAbhinay/LeetcodeVA/tree/master/1539-kth-missing-positive-number) |
 ## Backtracking
